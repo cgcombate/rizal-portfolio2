@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f6f1e6;
+  --color-parchment: #efe7d5;
+  --color-ink: #1b1410;
+  --color-ink-soft: #3a2f27;
+  --color-maroon: #7a1f2b;
+  --color-maroon-deep: #5c1620;
+  --color-gold: #c9a227;
+
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-script: 'Caveat', cursive;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+::selection {
+  background-color: var(--color-maroon);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-maroon);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.section-ink :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+/* Fine manuscript texture for light sections */
+.texture-paper {
+  background-image: radial-gradient(
+    rgba(27, 20, 16, 0.035) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Subtle grain for dark sections */
+.texture-ink {
+  background-image: radial-gradient(
+    rgba(246, 241, 230, 0.03) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+}
+
+.marginalia {
+  font-family: var(--font-script);
+  font-weight: 500;
+}
+
+/* The signature nib travels the flourish path while it is drawn */
+@keyframes pen-write {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+/* Once the signature is written, the pen lifts away */
+@keyframes pen-fade {
+  to {
+    opacity: 0;
+  }
+}
