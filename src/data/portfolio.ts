@@ -51,7 +51,7 @@ export const projects: Project[] = [
     title: "The Life & Works of Rizal — Timeline",
     shortDescription:
       "An interactive timeline of Rizal’s life abroad and in exile, mapping his writing against the events that shaped it.",
-    type: "Research · Timeline",
+    type: "Have yet to be discovered",
     href: "#",
     page: 2,
     marginalia: "from Calamba to the world",
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     title: "Mi Último Adiós — A Close Reading",
     shortDescription:
       "A close reading of Rizal’s farewell poem, tracing its imagery, metre, and the letter it became to a nation.",
-    type: "Literary Analysis",
+    type: "Have yet to be discovered",
     href: "#",
     page: 3,
     marginalia: "farewell, and an address",
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     title: "Filipino Identity in Rizal’s Essays",
     shortDescription:
       "A critical essay on how Rizal’s essays on the Philippines reframed identity against the colonial gaze.",
-    type: "Critical Essay",
+    type: "Have yet to be discovered",
     href: "#",
     page: 4,
     marginalia: "to the Filipinos, then and now",
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     title: "Mentors & Heroes of Rizal",
     shortDescription:
       "A research page on the figures who shaped Rizal — from family and teachers to the propagandists who shared his fight.",
-    type: "Research",
+    type: "Have yet to be discovered",
     href: "#",
     page: 5,
     marginalia: "we are all made of others",
